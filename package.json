@@ -1,0 +1,43 @@
+{
+  "name": "xts-interactive-api-ip",
+  "version": "3.0.3",
+  "description": "Unofficial Node.js client for the Symphony Fintech XTS Interactive API with local IP binding (fork of xts-interactive-api)",
+  "main": "./lib/index.js",
+  "files": [
+    "lib/",
+    "examples/"
+  ],
+  "keywords": [
+    "xts",
+    "xts-interactive-api",
+    "SymphonyFintech",
+    "Symphony",
+    "Fintech",
+    "trading",
+    "stockmarket",
+    "stock",
+    "Interactive",
+    "local-ip",
+    "ClientApp"
+  ],
+  "author": "multyfi",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14"
+  },
+  "dependencies": {
+    "axios": "^1.6.0",
+    "socket.io-client": "~2.2.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/multyfi/xts-interactive-api-ip.git"
+  },
+  "bugs": {
+    "url": "https://github.com/multyfi/xts-interactive-api-ip/issues"
+  },
+  "homepage": "https://github.com/multyfi/xts-interactive-api-ip#readme",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
